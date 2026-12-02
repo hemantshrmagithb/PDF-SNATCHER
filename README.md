@@ -6,7 +6,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-orange?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Version](https://img.shields.io/badge/Version-3.0%20PRO-ff6b00?style=for-the-badge)](https://github.com/praneelpandey/PDF-snatcher)
-[![Author](https://img.shields.io/badge/Created%20By-praneelpandey-6366f1?style=for-the-badge&logo=github)](https://github.com/praneelpandey)
+[![Author](https://img.shields.io/badge/Created%20By-praneelpandey-6366f1?style=for-the-badge&logo=github)](https://github.com/hemantshrmagithb)
 
 <br/>
 
@@ -40,7 +40,7 @@ Installing **PDF Snatcher PRO** takes less than 60 seconds.
 
 Clone using Git:
 ```bash
-git clone https://github.com/praneelpandey/PDF-snatcher.git
+git clone https://github.com/hemantshrmagithb/PDF-snatcher.git
 ```
 *Or click **Code → Download ZIP** on GitHub and extract the folder to your computer.*
 
