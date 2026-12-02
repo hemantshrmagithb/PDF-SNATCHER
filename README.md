@@ -5,7 +5,7 @@
 **The modern Chrome extension to intercept, unlock, and batch-download restricted PDFs from university portals and embedded viewers.**
 
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-orange?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[![Version](https://img.shields.io/badge/Version-3.0%20PRO-ff6b00?style=for-the-badge)](https://github.com/praneelpandey/PDF-snatcher)
+[![Version](https://img.shields.io/badge/Version-3.0%20PRO-ff6b00?style=for-the-badge)](https://github.com/hemantshrmagithb/PDF-snatcher)
 [![Author](https://img.shields.io/badge/Created%20By-praneelpandey-6366f1?style=for-the-badge&logo=github)](https://github.com/hemantshrmagithb)
 
 <br/>
